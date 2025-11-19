@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patient Portal - Healthcare Clinic</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <nav>
+        <div class="logo">
+          <h1>E&E HealthCare Portal</h1>
+        </div>
+        <div class="nav-menu">
+          <ul>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#appointments">Appointments</a></li>
+            <li><a href="#prescriptions">Prescriptions</a></li>
+            <li><a href="#medical-history">Medical History</a></li>
+            <li><a href="#profile">Profile</a></li>
+          </ul>
+        </div>
+        <div class="user-info">
+          <span>Emmanuel</span>
+          <button>Logout</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="patient-card">
+          <h3>Patient Information</h3>
+          <div class="patient-details">
+            <p><strong>Name:</strong> John Doe</p>
+            <p><strong>ID:</strong> P-2024-0001</p>
+            <p><strong>DOB:</strong> March 15, 1985</p>
+            <p><strong>Blood Type:</strong> O+</p>
+            <p><strong>Primary Doctor:</strong> Dr. Sarah Johnson</p>
+          </div>
+        </div>
+
+        <div class="quick-actions">
+          <h3>Quick Actions</h3>
+          <button>Request Appointment</button>
+          <button>Refill Prescription</button>
+          <button>View Test Results</button>
+          <button>Message Doctor</button>
+        </div>
+      </aside>
+
+      <!-- Main Content Area -->
+      <section class="main-content">
+        <!-- Dashboard Overview -->
+        <section id="dashboard" class="dashboard-overview">
+          <h2>Welcome, Emmanuel</h2>
+          <div class="alert-banner">
+            <p>
+              <strong>Alert:</strong> You have 1 upcoming appointment and 2
+              prescriptions due for refill.
+            </p>
+          </div>
+        </section>
+
+        <!-- Appointments Section -->
+        <section id="appointments" class="appointments-section">
+          <h2>Appointments</h2>
+
+          <div class="appointments-container">
+            <!-- Upcoming Appointments -->
+            <div class="appointments-list">
+              <h3>Upcoming Appointments</h3>
+
+              <article class="appointment-card">
+                <div class="appointment-header">
+                  <h4>Cardiology Check-up</h4>
+                  <span class="status-badge">Confirmed</span>
+                </div>
+                <div class="appointment-details">
+                  <p><strong>Doctor:</strong> Dr. Michael Chen</p>
+                  <p><strong>Date:</strong> December 15, 2024</p>
+                  <p><strong>Time:</strong> 2:30 PM - 3:00 PM</p>
+                  <p><strong>Location:</strong> Building A, Room 305</p>
+                  <p><strong>Type:</strong> Follow-up visit</p>
+                </div>
+                <div class="appointment-actions">
+                  <button>Reschedule</button>
+                  <button>Cancel</button>
+                  <button>Add to Calendar</button>
+                </div>
+              </article>
+
+              <article class="appointment-card">
+                <div class="appointment-header">
+                  <h4>General Health Check</h4>
+                  <span class="status-badge">Pending</span>
+                </div>
+                <div class="appointment-details">
+                  <p><strong>Doctor:</strong> Dr. Sarah Johnson</p>
+                  <p><strong>Date:</strong> December 22, 2024</p>
+                  <p><strong>Time:</strong> 10:00 AM - 10:30 AM</p>
+                  <p><strong>Location:</strong> Building B, Room 102</p>
+                  <p><strong>Type:</strong> Annual check-up</p>
+                </div>
+                <div class="appointment-actions">
+                  <button>Reschedule</button>
+                  <button>Cancel</button>
+                  <button>Add to Calendar</button>
+                </div>
+              </article>
+
+              <article class="appointment-card">
+                <div class="appointment-header">
+                  <h4>Lab Work</h4>
+                  <span class="status-badge">Cancelled</span>
+                </div>
+                <div class="appointment-details">
+                  <p><strong>Date:</strong> December 10, 2024</p>
+                  <p><strong>Time:</strong> 8:00 AM</p>
+                  <p><strong>Location:</strong> Lab Center, Ground Floor</p>
+                  <p><strong>Type:</strong> Blood tests</p>
+                  <p><strong>Reason:</strong> Cancelled by patient</p>
+                </div>
+                <div class="appointment-actions">
+                  <button>Reschedule</button>
+                </div>
+              </article>
+            </div>
+
+            <!-- Past Appointments -->
+            <div class="past-appointments">
+              <h3>Past Appointments</h3>
+
+              <article class="appointment-card past">
+                <div class="appointment-header">
+                  <h4>Follow-up Consultation</h4>
+                  <span class="status-badge">Completed</span>
+                </div>
+                <div class="appointment-details">
+                  <p><strong>Doctor:</strong> Dr. Patricia Lee</p>
+                  <p><strong>Date:</strong> November 20, 2024</p>
+                  <p>
+                    <strong>Notes:</strong> Patient shows improvement. Continue
+                    medication.
+                  </p>
+                </div>
+                <div class="appointment-actions">
+                  <button>View Details</button>
+                  <button>Download Report</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Prescriptions Section -->
+        <section id="prescriptions" class="prescriptions-section">
+          <h2>Prescriptions</h2>
+
+          <div class="prescriptions-container">
+            <!-- Active Prescriptions -->
+            <div class="active-prescriptions">
+              <h3>Active Prescriptions</h3>
+
+              <article class="prescription-card">
+                <div class="prescription-header">
+                  <h4>Metoprolol Tartrate</h4>
+                  <span class="status-badge">Active</span>
+                </div>
+                <div class="prescription-details">
+                  <p><strong>Strength:</strong> 50 mg</p>
+                  <p><strong>Form:</strong> Tablet</p>
+                  <p><strong>Dosage:</strong> Take 1 tablet twice daily</p>
+                  <p><strong>Quantity:</strong> 60 tablets</p>
+                  <p><strong>Prescribed by:</strong> Dr. Michael Chen</p>
+                  <p><strong>Date Prescribed:</strong> October 15, 2024</p>
+                  <p><strong>Refills Remaining:</strong> 3</p>
+                </div>
+                <div class="prescription-actions">
+                  <button>Request Refill</button>
+                  <button>View Details</button>
+                  <button>Print Prescription</button>
+                </div>
+              </article>
+
+              <article class="prescription-card">
+                <div class="prescription-header">
+                  <h4>Lisinopril</h4>
+                  <span class="status-badge">Active</span>
+                </div>
+                <div class="prescription-details">
+                  <p><strong>Strength:</strong> 10 mg</p>
+                  <p><strong>Form:</strong> Tablet</p>
+                  <p><strong>Dosage:</strong> Take 1 tablet once daily</p>
+                  <p><strong>Quantity:</strong> 30 tablets</p>
+                  <p><strong>Prescribed by:</strong> Dr. Sarah Johnson</p>
+                  <p><strong>Date Prescribed:</strong> September 1, 2024</p>
+                  <p><strong>Refills Remaining:</strong> 2</p>
+                </div>
+                <div class="prescription-actions">
+                  <button>Request Refill</button>
+                  <button>View Details</button>
+                  <button>Print Prescription</button>
+                </div>
+              </article>
+
+              <article class="prescription-card">
+                <div class="prescription-header">
+                  <h4>Atorvastatin</h4>
+                  <span class="status-badge alert">Refill Due</span>
+                </div>
+                <div class="prescription-details">
+                  <p><strong>Strength:</strong> 20 mg</p>
+                  <p><strong>Form:</strong> Tablet</p>
+                  <p><strong>Dosage:</strong> Take 1 tablet every evening</p>
+                  <p><strong>Quantity:</strong> 30 tablets</p>
+                  <p><strong>Prescribed by:</strong> Dr. Michael Chen</p>
+                  <p><strong>Date Prescribed:</strong> August 20, 2024</p>
+                  <p><strong>Refills Remaining:</strong> 1</p>
+                </div>
+                <div class="prescription-actions">
+                  <button>Request Refill</button>
+                  <button>View Details</button>
+                  <button>Print Prescription</button>
+                </div>
+              </article>
+            </div>
+
+            <!-- Expired/Inactive Prescriptions -->
+            <div class="expired-prescriptions">
+              <h3>Expired Prescriptions</h3>
+
+              <article class="prescription-card expired">
+                <div class="prescription-header">
+                  <h4>Omeprazole</h4>
+                  <span class="status-badge">Expired</span>
+                </div>
+                <div class="prescription-details">
+                  <p><strong>Strength:</strong> 20 mg</p>
+                  <p><strong>Dosage:</strong> Take 1 tablet before meals</p>
+                  <p><strong>Prescribed by:</strong> Dr. Patricia Lee</p>
+                  <p><strong>Date Prescribed:</strong> May 10, 2024</p>
+                  <p>
+                    <strong>Status:</strong> No refills available - prescription
+                    expired
+                  </p>
+                </div>
+                <div class="prescription-actions">
+                  <button>Request New Prescription</button>
+                  <button>View Details</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Medical History Section -->
+        <section id="medical-history" class="medical-history-section">
+          <h2>Medical History</h2>
+
+          <div class="medical-history-container">
+            <!-- Allergies -->
+            <div class="allergies-section">
+              <h3>Known Allergies</h3>
+              <div class="allergies-list">
+                <div class="allergy-item">
+                  <h4>Penicillin</h4>
+                  <p><strong>Reaction:</strong> Severe rash, swelling</p>
+                  <p><strong>Reported:</strong> July 2018</p>
+                </div>
+                <div class="allergy-item">
+                  <h4>Sulfa drugs</h4>
+                  <p><strong>Reaction:</strong> Gastrointestinal distress</p>
+                  <p><strong>Reported:</strong> March 2020</p>
+                </div>
+                <div class="allergy-item">
+                  <h4>Shellfish</h4>
+                  <p>
+                    <strong>Reaction:</strong> Throat swelling, anaphylaxis risk
+                  </p>
+                  <p><strong>Reported:</strong> January 2015</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Medical Conditions -->
+            <div class="conditions-section">
+              <h3>Current Medical Conditions</h3>
+              <div class="conditions-list">
+                <div class="condition-item">
+                  <h4>Hypertension</h4>
+                  <p><strong>Diagnosed:</strong> September 2020</p>
+                  <p><strong>Status:</strong> Managed with medication</p>
+                  <p>
+                    <strong>Notes:</strong> Blood pressure well controlled on
+                    current regimen
+                  </p>
+                </div>
+                <div class="condition-item">
+                  <h4>High Cholesterol</h4>
+                  <p><strong>Diagnosed:</strong> August 2023</p>
+                  <p><strong>Status:</strong> Stable</p>
+                  <p><strong>Notes:</strong> LDL levels within target range</p>
+                </div>
+                <div class="condition-item">
+                  <h4>Type 2 Diabetes</h4>
+                  <p><strong>Diagnosed:</strong> April 2022</p>
+                  <p><strong>Status:</strong> Well controlled</p>
+                  <p><strong>Notes:</strong> Last HbA1c: 6.8% (Target: <7%)</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Medical Timeline/History -->
+            <div class="timeline-section">
+              <h3>Medical Events Timeline</h3>
+              <div class="timeline">
+                <div class="timeline-event">
+                  <div class="event-date">November 2024</div>
+                  <div class="event-content">
+                    <h4>Annual Physical Examination</h4>
+                    <p>
+                      Comprehensive health screening completed. All vitals
+                      normal. Doctor: Dr. Sarah Johnson
+                    </p>
+                  </div>
+                </div>
+
+                <div class="timeline-event">
+                  <div class="event-date">October 2024</div>
+                  <div class="event-content">
+                    <h4>Cardiology Consultation</h4>
+                    <p>
+                      EKG and stress test performed. Results normal. Follow-up
+                      in 6 months. Doctor: Dr. Michael Chen
+                    </p>
+                  </div>
+                </div>
+
+                <div class="timeline-event">
+                  <div class="event-date">September 2024</div>
+                  <div class="event-content">
+                    <h4>Laboratory Tests</h4>
+                    <p>
+                      Blood work completed. Results: Glucose 118 mg/dL,
+                      Cholesterol 195 mg/dL. All within acceptable range.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="timeline-event">
+                  <div class="event-date">July 2024</div>
+                  <div class="event-content">
+                    <h4>Medication Adjustment</h4>
+                    <p>
+                      Atorvastatin increased to 20 mg daily based on lipid panel
+                      results. Doctor: Dr. Michael Chen
+                    </p>
+                  </div>
+                </div>
+
+                <div class="timeline-event">
+                  <div class="event-date">May 2024</div>
+                  <div class="event-content">
+                    <h4>Diabetes Management Review</h4>
+                    <p>
+                      HbA1c test: 6.8%. Good disease control maintained.
+                      Continue current therapy. Doctor: Dr. Patricia Lee
+                    </p>
+                  </div>
+                </div>
+
+                <div class="timeline-event">
+                  <div class="event-date">March 2024</div>
+                  <div class="event-content">
+                    <h4>Imaging Study - Chest X-ray</h4>
+                    <p>
+                      Routine chest X-ray performed. Results: No abnormalities
+                      detected.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Surgeries/Procedures -->
+            <div class="surgeries-section">
+              <h3>Past Surgeries & Procedures</h3>
+              <div class="surgeries-list">
+                <div class="surgery-item">
+                  <h4>Appendectomy</h4>
+                  <p><strong>Date:</strong> August 2005</p>
+                  <p><strong>Hospital:</strong> City Medical Center</p>
+                  <p><strong>Surgeon:</strong> Dr. James Wilson</p>
+                  <p>
+                    <strong>Notes:</strong> Routine procedure. Full recovery.
+                  </p>
+                </div>
+                <div class="surgery-item">
+                  <h4>Cataract Surgery - Right Eye</h4>
+                  <p><strong>Date:</strong> June 2019</p>
+                  <p><strong>Hospital:</strong> Vision Care Hospital</p>
+                  <p><strong>Surgeon:</strong> Dr. Robert Chen</p>
+                  <p>
+                    <strong>Notes:</strong> IOL implant placed. Vision improved.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Immunization Record -->
+            <div class="immunization-section">
+              <h3>Immunization Records</h3>
+              <div class="immunization-list">
+                <div class="immunization-item">
+                  <h4>COVID-19 Vaccine</h4>
+                  <p><strong>Type:</strong> Pfizer-BioNTech</p>
+                  <p><strong>Doses:</strong> 3 doses completed</p>
+                  <p><strong>Last Dose:</strong> January 2024</p>
+                </div>
+                <div class="immunization-item">
+                  <h4>Influenza Vaccine</h4>
+                  <p><strong>Date:</strong> November 2024</p>
+                  <p><strong>Type:</strong> Seasonal flu shot</p>
+                  <p><strong>Next Due:</strong> November 2025</p>
+                </div>
+                <div class="immunization-item">
+                  <h4>Tetanus/Diphtheria</h4>
+                  <p><strong>Date:</strong> September 2019</p>
+                  <p><strong>Next Due:</strong> September 2029</p>
+                </div>
+                <div class="immunization-item">
+                  <h4>Pneumococcal Vaccine</h4>
+                  <p><strong>Date:</strong> August 2020</p>
+                  <p><strong>Type:</strong> Pneumovax 23</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>About</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Our Services</a></li>
+            <li><a href="#">Locations</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">HIPAA Compliance</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Emergency</h4>
+          <p><strong>Emergency Hotline:</strong> 911</p>
+          <p><strong>Hospital Hotline:</strong> +256 7000 000 000</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Healthcare Clinic. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
